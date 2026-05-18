@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Sadar</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0e1a;
+      --surface: #111827;
+      --border: rgba(255,255,255,0.07);
+      --green: #4ade80;
+      --green-dim: rgba(74,222,128,0.12);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --heading: #f8fafc;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+      min-height: 100vh;
+    }
+
+    /* Subtle grid background */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(74,222,128,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(74,222,128,0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 80px 32px 120px;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 72px;
+    }
+
+    .logo {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .logo-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      box-shadow: 0 0 32px rgba(74,222,128,0.25), 0 8px 24px rgba(0,0,0,0.4);
+    }
+
+    .logo-text {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      color: var(--green);
+      letter-spacing: 0.04em;
+    }
+
+    header h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(36px, 6vw, 52px);
+      color: var(--heading);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    header h1 em {
+      font-style: italic;
+      color: var(--green);
+    }
+
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+      font-weight: 300;
+      letter-spacing: 0.03em;
+    }
+
+    .divider {
+      width: 48px;
+      height: 2px;
+      background: var(--green);
+      margin: 28px auto 0;
+      border-radius: 2px;
+      opacity: 0.6;
+    }
+
+    /* Intro card */
+    .intro-card {
+      background: var(--green-dim);
+      border: 1px solid rgba(74,222,128,0.18);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 64px;
+      font-size: 15px;
+      color: #cbd5e1;
+      line-height: 1.8;
+    }
+
+    .intro-card strong { color: var(--green); font-weight: 600; }
+
+    /* Sections */
+    section {
+      margin-bottom: 52px;
+      padding-bottom: 52px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .section-num {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--green);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 26px;
+      color: var(--heading);
+      margin-bottom: 18px;
+      line-height: 1.25;
+    }
+
+    p {
+      color: #cbd5e1;
+      margin-bottom: 14px;
+      font-size: 15px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    /* Highlight boxes */
+    .highlight {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--green);
+      border-radius: 0 10px 10px 0;
+      padding: 18px 22px;
+      margin: 20px 0;
+      font-size: 15px;
+      color: #cbd5e1;
+    }
+
+    .highlight strong {
+      color: var(--heading);
+      font-weight: 600;
+    }
+
+    /* Item list */
+    .item-list {
+      list-style: none;
+      margin: 18px 0;
+    }
+
+    .item-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 15px;
+      color: #cbd5e1;
+    }
+
+    .item-list li:last-child { border-bottom: none; }
+
+    .item-list .icon {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--green-dim);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      margin-top: 1px;
+    }
+
+    /* Contact card */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+    }
+
+    .contact-card h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      color: var(--heading);
+      margin-bottom: 10px;
+    }
+
+    .contact-card p {
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+
+    .contact-card a {
+      display: inline-block;
+      background: var(--green);
+      color: #0a0e1a;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 28px;
+      border-radius: 100px;
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      transition: opacity 0.2s;
+    }
+
+    .contact-card a:hover { opacity: 0.85; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 80px;
+      padding-top: 40px;
+      border-top: 1px solid var(--border);
+    }
+
+    footer p {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    @media (max-width: 600px) {
+      .wrap { padding: 48px 20px 80px; }
+      .intro-card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <div class="logo">
+        <img class="logo-img" src="data:image/png;base64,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" alt="Sadar logo" />
+        <span class="logo-text">Sadar</span>
+      </div>
+      <h1>Privacy <em>Policy</em></h1>
+      <p class="meta">Effective date: January 1, 2025 &nbsp;·&nbsp; Last updated: May 2025</p>
+      <div class="divider"></div>
+    </header>
+
+    <div class="intro-card">
+      <strong>The short version:</strong> Sadar stores all your data locally on your device only. We do not collect, transmit, or share any personal information. We have no servers holding your data. What's on your phone stays on your phone.
+    </div>
+
+    <section>
+      <span class="section-num">01</span>
+      <h2>Information We Collect</h2>
+      <p>Sadar does not collect any personal information. The app operates entirely on your device without communicating with any external servers or third-party services.</p>
+      <div class="highlight">
+        <strong>All data you enter</strong> — including expense amounts, categories, budget settings, and transaction history — is stored locally on your device using iOS secure storage (UserDefaults). It never leaves your device.
+      </div>
+      <p>We do not collect, process, or have access to:</p>
+      <ul class="item-list">
+        <li><span class="icon">🚫</span> Your name, email address, or any contact information</li>
+        <li><span class="icon">🚫</span> Financial account details or bank information</li>
+        <li><span class="icon">🚫</span> Location data</li>
+        <li><span class="icon">🚫</span> Device identifiers or advertising IDs</li>
+        <li><span class="icon">🚫</span> Usage analytics or crash reports sent to us</li>
+        <li><span class="icon">🚫</span> Any data transmitted over the internet</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="section-num">02</span>
+      <h2>How Your Data Is Stored</h2>
+      <p>Your expense records, budget settings, categories, and Mindful Score data are stored exclusively on your iOS device using Apple's built-in local storage system.</p>
+      <ul class="item-list">
+        <li><span class="icon">📱</span> Data is stored on-device only — no cloud, no servers</li>
+        <li><span class="icon">🔒</span> Subject to iOS device encryption and your device passcode</li>
+        <li><span class="icon">🗑️</span> Deleting the app permanently removes all data from your device</li>
+        <li><span class="icon">☁️</span> iCloud sync is not enabled — data does not transfer between devices</li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="section-num">03</span>
+      <h2>Third-Party Services</h2>
+      <p>Sadar does not integrate with any third-party analytics platforms, advertising networks, or data brokers. We do not use:</p>
+      <ul class="item-list">
+        <li><span class="icon">🚫</span> Firebase, Mixpanel, Amplitude, or any analytics SDK</li>
+        <li><span class="icon">🚫</span> AdMob, Meta Audience Network, or any ad network</li>
+        <li><span class="icon">🚫</span> Crash reporting services like Crashlytics or Sentry</li>
+        <li><span class="icon">🚫</span> Any SDK that transmits data off your device</li>
+      </ul>
+      <p>The only external service interaction is through Apple's App Store for distribution and optional Siri Shortcuts integration, which is handled entirely by iOS and Apple's frameworks.</p>
+    </section>
+
+    <section>
+      <span class="section-num">04</span>
+      <h2>Siri Shortcuts</h2>
+      <p>If you choose to use Siri Shortcuts to log expenses, voice data is processed by Apple's Siri service according to <a href="https://www.apple.com/legal/privacy/" style="color: var(--green); text-decoration: none;">Apple's Privacy Policy</a>. Sadar itself only receives the text result of your voice command — no audio is stored by the app.</p>
+    </section>
+
+    <section>
+      <span class="section-num">05</span>
+      <h2>Children's Privacy</h2>
+      <p>Sadar is not directed at children under the age of 13. We do not knowingly collect personal information from children. Since we collect no personal information from any user, this requirement is satisfied by design.</p>
+    </section>
+
+    <section>
+      <span class="section-num">06</span>
+      <h2>Changes to This Policy</h2>
+      <p>If we ever update this Privacy Policy, we will post the updated version on this page with a revised effective date. We encourage you to review this page periodically. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+      <p>Given that Sadar currently collects no data, we do not anticipate significant changes to this policy without first notifying users through an app update.</p>
+    </section>
+
+    <section>
+      <span class="section-num">07</span>
+      <h2>Your Rights</h2>
+      <p>Since all data is stored locally on your device, you have complete control at all times:</p>
+      <ul class="item-list">
+        <li><span class="icon">✅</span> <strong>Access:</strong> All your data is visible directly within the app</li>
+        <li><span class="icon">✅</span> <strong>Delete:</strong> Delete individual records in-app, or uninstall the app to remove everything</li>
+        <li><span class="icon">✅</span> <strong>Portability:</strong> Your data stays on your device — no accounts to close or exports to request</li>
+      </ul>
+    </section>
+
+    <div class="contact-card">
+      <h3>Questions or concerns?</h3>
+      <p>If you have any questions about this Privacy Policy or the Sadar app, feel free to reach out.</p>
+      <a href="mailto:your@email.com">Contact Us</a>
+    </div>
+
+    <footer>
+      <p>Sadar — Mindful Expense Tracker</p>
+      <p>This privacy policy is effective as of January 1, 2025</p>
+    </footer>
+
+  </div>
+</body>
+</html>
